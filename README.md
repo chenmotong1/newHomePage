@@ -1,3 +1,15 @@
+本项目是借助AI对于https://landonorris.com/首页人像与头盔像由于鼠标移动的交互的分析来实现
+
+<img width="1198" height="640" alt="image" src="https://github.com/user-attachments/assets/162aa769-3e8d-4083-b54c-8e8d30c0ae04" />
+
+
+不过在这里，他并不完善，它只制作了与其首页差不多的鼠标移动来造成“头盔面”的透视效果，我的选图也不是很好。
+并且，这个主页是及其吃GPU来渲染的，可能AI制作的也不一定靠谱。
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
